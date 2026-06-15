@@ -1,0 +1,5 @@
+from Main_OptimalNeighbor_DL_train import optimalNeighborSelection_train
+from Main_OptimalNeighbor_DL_test import optimalNeighborSelection_test
+
+optimalNeighborSelection_train()
+optimalNeighborSelection_test()

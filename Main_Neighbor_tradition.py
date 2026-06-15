@@ -1,0 +1,5 @@
+from Main_Neighbor_tradition_train import Step1_Neighbor_maxEnt_train
+from Main_Neighbor_tradition_test import Step1_Neighbor_maxEnt_test
+
+Step1_Neighbor_maxEnt_train()
+Step1_Neighbor_maxEnt_test()

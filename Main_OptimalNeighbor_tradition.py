@@ -1,0 +1,7 @@
+from Main_OptimalNeighbor_tradition_train import Step1_OptimalNeighbor_maxEnt_train
+from Main_OptimalNeighbor_tradition_test import Step1_OptimalNeighbor_maxEnt_test
+from Main_OptimalNeighbor_tradition_val import Step1_OptimalNeighbor_maxEnt_val
+
+Step1_OptimalNeighbor_maxEnt_train()
+Step1_OptimalNeighbor_maxEnt_test()
+Step1_OptimalNeighbor_maxEnt_val()
