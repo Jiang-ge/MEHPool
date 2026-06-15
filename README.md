@@ -10,6 +10,8 @@ So we proposed MEHPool, a plug-and-play module that does two things:<br>
 
 while preserving the geometric structure. The idea is to keep the most informative vertices and drop the rest.
 
+<img width="3006" height="2060" alt="1" src="https://github.com/user-attachments/assets/3ddf2624-9533-4d9b-b2c6-c5cc9fdcb002" />
+
 ## Citation
 If you find our work useful for your research, please cite:
 ```
